@@ -1,0 +1,4 @@
+pygame==2.5.2
+pymunk==6.6.0
+neat-python==0.92
+numpy==1.26.4
